@@ -42,7 +42,7 @@ Run the SQL scripts in ```/sql``` against PostgreSQL using psql to build fantasy
 
 **2.** Configure Connection.
 
-Inside ```src/MainRunner.cs``` change the username & password identifiers in the connection string to match local PostgreSQL authentication (setup first if not setup).
+Inside ```src/BaseballStatsManager/MainRunner.cs``` change the username & password identifiers in the connection string to match local PostgreSQL authentication (setup first if not setup).
 
 **3.** Run ETL Pipeline.
 
