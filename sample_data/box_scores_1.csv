@@ -1,0 +1,5 @@
+game_id,player_id,position_played,at_bats,hits,doubles,triples,home_runs,rbi,runs_scored,batting_strikeouts,walks,outs_recorded,hits_allowed,pitching_strikeouts,walks_allowed,runs_allowed,earned_runs,saved_game,putouts,assists,errors
+3,10,LF,4,2,1,0,0,2,1,1,1,0,0,0,0,0,0,false,2,0,0
+3,6,C,3,1,0,0,1,2,1,1,0,0,0,0,0,0,0,false,7,1,0
+3,4,2B,3,5,0,0,0,1,1,0,0,0,0,0,0,0,0,false,3,2,0
+3,999,CF,4,1,0,0,0,0,0,2,0,0,0,0,0,0,0,false,1,0,0
